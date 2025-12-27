@@ -72,3 +72,20 @@
 .food-item-counter img{
     width: 30px;
 }
+.food-item-counter p {
+    width: 24px;
+    text-align: center;
+    margin: 0;
+    font-weight: 500;
+}
+
+.food-item-counter img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.food-item-counter {
+    min-width: 100px;
+    justify-content: space-between;
+}
